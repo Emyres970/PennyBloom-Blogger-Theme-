@@ -1,0 +1,6 @@
+{
+  "name": "MoseB Dev Studio",
+  "description": "Local clone, live Blogger theme preview, editor, and Python XML build environment for Asoshido/MoseB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

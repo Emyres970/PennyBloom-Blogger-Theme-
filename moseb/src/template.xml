@@ -1,0 +1,726 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true'
+      expr:dir='data:blog.languageDirection' lang='en'
+      xmlns='http://www.w3.org/1999/xhtml'
+      xmlns:b='http://www.google.com/2005/gml/b'
+      xmlns:data='http://www.google.com/2005/gml/data'
+      xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+  <title><data:blog.pageTitle/></title>
+  <b:include data='blog' name='all-head-content'/>
+  <link href='https://fonts.googleapis.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+  <link href='https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap' rel='stylesheet'/>
+  <b:skin><![CDATA[
+{{STYLES}}
+  ]]></b:skin>
+</head>
+<body>
+  <div class='ns-site' id='top'>
+
+    <!-- STICKY HEADER -->
+    <header class='ns-header' id='ns-header' role='banner'>
+      <div class='ns-header__inner'>
+        <p class='ns-logo'>
+          <a class='ns-logo__link' expr:href='data:blog.homepageUrl'>
+            <span class='ns-logo__first'>PENNY</span>
+            <span class='ns-logo__badge'>BLOOM</span>
+          </a>
+        </p>
+
+        <div class='ns-header__controls'>
+          <nav aria-label='Primary navigation' class='ns-nav' role='navigation'>
+            <ul class='ns-nav__list'>
+              <li><a class='ns-nav__link' href='/search/label/Money%20Management'>Money Management</a></li>
+              <li><a class='ns-nav__link' href='/search/label/Debts%20%26%20Credits'>Debts &amp; Credits</a></li>
+              <li><a class='ns-nav__link' href='/search/label/Wealth%20Building'>Wealth Building</a></li>
+              <li><a class='ns-nav__link' href='/search/label/Money%20Making'>Money Making</a></li>
+              <li><a class='ns-nav__link' href='/p/about-us.html'>About Us</a></li>
+              <li><a class='ns-nav__link' href='/p/contact-us.html'>Contact Us</a></li>
+            </ul>
+          </nav>
+
+          <button aria-label='Open search' class='ns-search-trigger' id='ns-search-trigger' type='button'>
+            <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.1' viewBox='0 0 24 24'>
+              <circle cx='11' cy='11' r='7'/>
+              <line x1='16.65' x2='21' y1='16.65' y2='21'/>
+            </svg>
+          </button>
+
+          <button aria-controls='ns-mobile-drawer' aria-expanded='false' aria-label='Open menu' class='ns-mobile-toggle' id='ns-mobile-toggle' type='button'>
+            <svg aria-hidden='true' class='ns-icon-menu' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.1' viewBox='0 0 24 24'>
+              <line x1='4' x2='20' y1='6' y2='6'/>
+              <line x1='4' x2='20' y1='12' y2='12'/>
+              <line x1='4' x2='20' y1='18' y2='18'/>
+            </svg>
+            <svg aria-hidden='true' class='ns-icon-close' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='2.1' viewBox='0 0 24 24'>
+              <line x1='5' x2='19' y1='5' y2='19'/>
+              <line x1='19' x2='5' y1='5' y2='19'/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class='ns-mobile-drawer' hidden='hidden' id='ns-mobile-drawer'>
+        <nav aria-label='Mobile menu' class='ns-mobile-drawer__card'>
+          <ul class='ns-mobile-drawer__list'>
+            <li><a class='ns-mobile-drawer__link' href='/search/label/Money%20Management'>Money Management</a></li>
+            <li><a class='ns-mobile-drawer__link' href='/search/label/Debts%20%26%20Credits'>Debts &amp; Credits</a></li>
+            <li><a class='ns-mobile-drawer__link' href='/search/label/Wealth%20Building'>Wealth Building</a></li>
+            <li><a class='ns-mobile-drawer__link' href='/search/label/Money%20Making'>Money Making</a></li>
+            <li><a class='ns-mobile-drawer__link' href='/p/about-us.html'>About Us</a></li>
+            <li><a class='ns-mobile-drawer__link' href='/p/contact-us.html'>Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- SEARCH OVERLAY MODAL -->
+    <div aria-label='Site search' aria-modal='true' class='ns-search-modal' hidden='hidden' id='ns-search-modal' role='dialog'>
+      <form action='/search' class='ns-search-modal__bar' method='get' role='search'>
+        <input aria-label='Search PennyBloom' autocomplete='off' class='ns-search-modal__input' id='ns-search-modal-input' name='q' placeholder='Search PennyBloom...' type='search'/>
+        <button aria-label='Submit search' class='ns-search-modal__submit' type='submit'>
+          <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.1' viewBox='0 0 24 24'>
+            <circle cx='11' cy='11' r='7'/>
+            <line x1='16.65' x2='21' y1='16.65' y2='21'/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class='ns-main' id='main-content' role='main'>
+
+      <!-- 1. 404 ERROR PAGE (outside Blog1 so it always renders) -->
+      <b:if cond='data:view.isError'>
+        <div class='ns-error-main'>
+          <div class='ns-error-inner'>
+            <h1 class='ns-error-code'>404</h1>
+            <h2 class='ns-error-heading'>We couldn&#39;t find that page.</h2>
+            <p class='ns-error-text'>The page may have moved or been removed. Search for what you need below or return to the homepage.</p>
+            <form action='/search' class='ns-inline-search-form' method='get' role='search'>
+              <input aria-label='Search articles' name='q' placeholder='Search articles...' type='search'/>
+              <button type='submit'>Search</button>
+            </form>
+            <div class='ns-error-cta'>
+              <a class='ns-hard-shadow-btn' expr:href='data:blog.homepageUrl'>Back to Homepage</a>
+            </div>
+          </div>
+        </div>
+      </b:if>
+
+      <!-- 2. HOMEPAGE (outside Blog1 so it is 100% immune to Blogger widget cache issues) -->
+      <b:if cond='data:view.isHomepage'>
+        <!-- Hero Section -->
+        <section class='ns-hero'>
+          <div class='ns-hero__columns'>
+            <div>
+              <h1 class='ns-hero__title'>Understand Your Money.<br/>Make Thoughtful Decisions.</h1>
+              <p class='ns-hero__lead'>Explore money management, spending behaviour, saving, debt, and wealth-building from a deeper standpoint. Through research, personal experiences, and practical analysis, PennyBloom helps you question familiar money advice and build lasting financial stability.</p>
+              <a class='ns-hard-shadow-btn' href='/search?max-results=20'>Explore PennyBloom</a>
+            </div>
+            <div class='ns-hero__frame-wrap'>
+              <figure class='ns-hero__photo'>
+                <img alt='Forest green PennyBloom journal, brass pen, and burgundy espresso cup on a sunlit desk' src='{{IMG_HERO}}'/>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- Where Would You Like to Start? (4 Categories) -->
+        <section class='ns-categories' id='where-to-start'>
+          <h2 class='ns-categories__heading'>Where would you like to start?</h2>
+          <div class='ns-categories__grid'>
+            <article class='ns-cat-card'>
+              <figure class='ns-cat-card__image'>
+                <img alt='Money Management collection' src='{{IMG_CAT_MONEY_MANAGEMENT}}'/>
+              </figure>
+              <a class='ns-overlap-btn' href='/search/label/Money%20Management'>Show Me More</a>
+              <h3 class='ns-cat-card__label'>Money Management</h3>
+            </article>
+            <article class='ns-cat-card'>
+              <figure class='ns-cat-card__image'>
+                <img alt='Debts and Credits collection' src='{{IMG_CAT_DEBTS_CREDITS}}'/>
+              </figure>
+              <a class='ns-overlap-btn' href='/search/label/Debts%20%26%20Credits'>Show Me More</a>
+              <h3 class='ns-cat-card__label'>Debts &amp; Credits</h3>
+            </article>
+            <article class='ns-cat-card'>
+              <figure class='ns-cat-card__image'>
+                <img alt='Wealth Building collection' src='{{IMG_CAT_WEALTH_BUILDING}}'/>
+              </figure>
+              <a class='ns-overlap-btn' href='/search/label/Wealth%20Building'>Show Me More</a>
+              <h3 class='ns-cat-card__label'>Wealth Building</h3>
+            </article>
+            <article class='ns-cat-card'>
+              <figure class='ns-cat-card__image'>
+                <img alt='Money Making collection' src='{{IMG_CAT_MONEY_MAKING}}'/>
+              </figure>
+              <a class='ns-overlap-btn' href='/search/label/Money%20Making'>Show Me More</a>
+              <h3 class='ns-cat-card__label'>Money Making</h3>
+            </article>
+          </div>
+        </section>
+
+        <!-- Newsletter Signup Banner -->
+        <section class='ns-newsletter' id='newsletter'>
+          <div class='ns-newsletter__inner'>
+            <h2 class='ns-newsletter__title'>THINK DEEPER ABOUT YOUR FINANCIAL DECISIONS.</h2>
+            <p class='ns-newsletter__sub'>&#10022; RESEARCH, PERSONAL EXPERIENCES &amp; PRACTICAL PERSPECTIVES ON MONEY BEHAVIOUR, DEBT &amp; WEALTH-BUILDING &#10022;</p>
+            <form class='ns-newsletter-form' data-kit-action='{{KIT_ACTION_URL}}' method='post' novalidate='novalidate'>
+              <input aria-label='Name' class='ns-newsletter-form__input' name='name' placeholder='Name' type='text'/>
+              <input aria-label='Email' class='ns-newsletter-form__input' name='email' placeholder='Email' required='required' type='email'/>
+              <button class='ns-newsletter-form__submit' type='submit'>Get the Newsletter</button>
+              <p aria-live='polite' class='ns-newsletter-form__status'/>
+            </form>
+          </div>
+        </section>
+
+      </b:if>
+
+      <!-- 2b. HYBRID "POSTS YOU WOULD LOVE!!!" (Pinned 'Featured' label + Real Blogger Most-Viewed Stats) -->
+      <b:section class='ns-popular-section' id='popular-loved' name='Posts You Would LOVE (Most Viewed)' showaddelement='no'>
+        <b:widget id='PopularPosts1' locked='true' title='Posts You Would LOVE!!!' type='PopularPosts' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='numItemsToShow'>8</b:widget-setting>
+            <b:widget-setting name='showThumbnails'>true</b:widget-setting>
+            <b:widget-setting name='showSnippets'>false</b:widget-setting>
+            <b:widget-setting name='timeRange'>ALL_TIME</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main' var='this'>
+            <b:if cond='data:view.isHomepage'>
+              <section class='ns-loved-section' id='ns-loved-section'>
+                <div class='ns-loved-banner'>
+                  <h2 class='ns-loved-banner__title'>Posts You Would LOVE!!!</h2>
+                </div>
+                <div class='ns-loved-frame'>
+                  <div class='ns-post-grid ns-post-grid--4' data-ns-count='4' data-ns-empty='Add the Featured label to posts in Blogger or publish more posts to populate this section.' data-ns-hybrid-loved='true' data-ns-label='Featured' id='ns-loved-grid'>
+                    <b:if cond='data:posts'>
+                      <b:loop index='i' values='data:posts' var='post'>
+                        <b:if cond='data:i &lt; 4'>
+                          <article class='ns-post-card'>
+                            <b:if cond='data:post.featuredImage'>
+                              <a class='ns-post-card__thumb' expr:href='data:post.url'>
+                                <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
+                              </a>
+                            </b:if>
+                            <h3 class='ns-post-card__title'>
+                              <a expr:href='data:post.url'><data:post.title/></a>
+                            </h3>
+                            <b:if cond='data:post.date'>
+                              <time class='ns-post-card__date'><data:post.date/></time>
+                            </b:if>
+                          </article>
+                        </b:if>
+                      </b:loop>
+                    <b:else/>
+                      <p class='ns-feed-empty'>Loading popular posts...</p>
+                    </b:if>
+                  </div>
+                  <!-- Hidden SSR pool of up to 8 real most-viewed posts from Blogger Stats for hybrid Featured + Popular merging -->
+                  <div class='ns-popular-pool' hidden='hidden' id='ns-popular-pool'>
+                    <b:loop values='data:posts' var='post'>
+                      <div class='ns-popular-pool__item' expr:data-date='data:post.date' expr:data-thumb='data:post.featuredImage' expr:data-title='data:post.title' expr:data-url='data:post.url'/>
+                    </b:loop>
+                  </div>
+                </div>
+              </section>
+            </b:if>
+          </b:includable>
+        </b:widget>
+      </b:section>
+
+      <!-- 2c. HOMEPAGE (continued after popular-loved section) -->
+      <b:if cond='data:view.isHomepage'>
+
+        <!-- Latest Posts -->
+        <div class='ns-strip-header'>
+          <div class='ns-strip-header__inner'>
+            <h2 class='ns-strip-header__title'>Latest<br/>Posts</h2>
+            <a class='ns-see-all-btn' href='/search?max-results=20'>See<br/>All</a>
+          </div>
+        </div>
+        <section class='ns-feed-section'>
+          <div class='ns-feed-frame'>
+            <div class='ns-post-grid ns-post-grid--3' data-ns-count='6' data-ns-empty='Publish posts in Blogger to populate Latest Posts.' data-ns-feed='latest' data-ns-label=''>
+              <p class='ns-feed-empty'>Loading latest posts...</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Label Feed 1: Money Management -->
+        <div class='ns-strip-header'>
+          <div class='ns-strip-header__inner'>
+            <h2 class='ns-strip-header__title'>Money<br/>Management</h2>
+            <a class='ns-see-all-btn' href='/search/label/Money%20Management'>See<br/>All</a>
+          </div>
+        </div>
+        <section class='ns-feed-section'>
+          <div class='ns-feed-frame'>
+            <div class='ns-post-grid ns-post-grid--3' data-ns-count='3' data-ns-empty='Add the Money Management label to display posts here.' data-ns-feed='cat-money-management' data-ns-label='Money Management'>
+              <p class='ns-feed-empty'>Loading posts...</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Label Feed 2: Debts & Credits -->
+        <div class='ns-strip-header'>
+          <div class='ns-strip-header__inner'>
+            <h2 class='ns-strip-header__title'>Debts &amp;<br/>Credits</h2>
+            <a class='ns-see-all-btn' href='/search/label/Debts%20%26%20Credits'>See<br/>All</a>
+          </div>
+        </div>
+        <section class='ns-feed-section'>
+          <div class='ns-feed-frame'>
+            <div class='ns-post-grid ns-post-grid--3' data-ns-count='3' data-ns-empty='Add the Debts &amp; Credits label to display posts here.' data-ns-feed='cat-debts-credits' data-ns-label='Debts &amp; Credits'>
+              <p class='ns-feed-empty'>Loading posts...</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Label Feed 3: Wealth Building -->
+        <div class='ns-strip-header'>
+          <div class='ns-strip-header__inner'>
+            <h2 class='ns-strip-header__title'>Wealth<br/>Building</h2>
+            <a class='ns-see-all-btn' href='/search/label/Wealth%20Building'>See<br/>All</a>
+          </div>
+        </div>
+        <section class='ns-feed-section'>
+          <div class='ns-feed-frame'>
+            <div class='ns-post-grid ns-post-grid--3' data-ns-count='3' data-ns-empty='Add the Wealth Building label to display posts here.' data-ns-feed='cat-wealth-building' data-ns-label='Wealth Building'>
+              <p class='ns-feed-empty'>Loading posts...</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Label Feed 4: Money Making -->
+        <div class='ns-strip-header'>
+          <div class='ns-strip-header__inner'>
+            <h2 class='ns-strip-header__title'>Money<br/>Making</h2>
+            <a class='ns-see-all-btn' href='/search/label/Money%20Making'>See<br/>All</a>
+          </div>
+        </div>
+        <section class='ns-feed-section'>
+          <div class='ns-feed-frame'>
+            <div class='ns-post-grid ns-post-grid--3' data-ns-count='3' data-ns-empty='Add the Money Making label to display posts here.' data-ns-feed='cat-money-making' data-ns-label='Money Making'>
+              <p class='ns-feed-empty'>Loading posts...</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Meet The Founder Spotlight -->
+        <section class='ns-author-section' id='meet-the-founder'>
+          <div class='ns-author-columns'>
+            <div class='ns-polaroid-stack'>
+              <div class='ns-polaroid ns-polaroid--top'>
+                <img alt='PennyBloom finance journal and workspace' src='{{IMG_FOUNDER_TOP}}'/>
+              </div>
+              <div class='ns-polaroid ns-polaroid--bottom'>
+                <img alt='BM Asoshido, founder of PennyBloom' src='{{IMG_FOUNDER_PORTRAIT}}'/>
+                <p class='ns-polaroid-signature'>BM Asoshido</p>
+              </div>
+            </div>
+            <div class='ns-author__bio'>
+              <p class='ns-author__eyebrow'>Meet The Founder</p>
+              <h2 class='ns-author__greeting'>BM Asoshido</h2>
+              <p>BM Asoshido is the founder of PennyBloom, an independent personal finance publication exploring money, financial behaviour and the decisions that shape people&#39;s financial lives. My interest in personal finance goes beyond conventional money-management principles, focusing on why people make certain financial decisions, how everyday behaviours influence financial outcomes and why familiar financial advice does not always produce the expected results.</p>
+              <p>Through PennyBloom, BM combines personal experiences, research, financial analysis and practical perspectives to examine money from a deeper standpoint. My approach is guided by curiosity, critical thinking and a commitment to understand the factors behind people&#39;s financial choices.</p>
+              <p>My vision is to encourage more informed conversations about money and help readers develop a clearer understanding of their financial habits, make thoughtful decisions and build greater financial stability over time.</p>
+              <div class='ns-author__cta'>
+                <a class='ns-hard-shadow-btn' href='/p/about-us.html'>Learn More About PennyBloom</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </b:if>
+
+      <!-- 3. BLOG1 SECTION (Posts, Static Pages, Search, Label, Archive) -->
+      <b:section class='ns-blog-section' id='main-posts' name='Main Posts' showaddelement='no'>
+        <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+          <b:includable id='main' var='top'>
+            <b:if cond='data:view.isHomepage'>
+              <!-- Homepage sections render directly above outside Blog1 -->
+            <b:else/>
+              <b:if cond='data:view.isError'>
+                <!-- 404 renders directly above outside Blog1 -->
+              <b:else/>
+
+                <!-- SINGLE POST -->
+                <b:if cond='data:view.isPost'>
+                  <div class='ns-single-main'>
+                    <b:loop values='data:posts' var='post'>
+                      <article class='ns-single-article' itemscope='itemscope' itemtype='https://schema.org/BlogPosting'>
+                        <nav aria-label='Breadcrumb' class='ns-breadcrumbs'>
+                          <a expr:href='data:blog.homepageUrl'>Home</a>
+                          <b:if cond='data:post.labels'>
+                            <span class='ns-breadcrumbs__sep'>&#187;</span>
+                            <a expr:href='data:post.labels.first.url'><data:post.labels.first.name/></a>
+                          </b:if>
+                          <span class='ns-breadcrumbs__sep'>&#187;</span>
+                          <span><data:post.title/></span>
+                        </nav>
+
+                        <h1 class='ns-single-title' itemprop='headline'><data:post.title/></h1>
+
+                        <div class='ns-single-meta'>
+                          <time itemprop='datePublished'><data:post.date/></time>
+                          <span>by</span>
+                          <a class='ns-single-meta__author' href='/p/about-us.html' itemprop='author'>BM Asoshido</a>
+                        </div>
+
+                        <b:if cond='data:post.featuredImage'>
+                          <figure class='ns-single-featured'>
+                            <img expr:alt='data:post.title' expr:src='data:post.featuredImage' itemprop='image'/>
+                          </figure>
+                        </b:if>
+
+                        <div aria-label='Share this article' class='ns-share-row' expr:data-share-image='data:post.featuredImage' expr:data-share-title='data:post.title' expr:data-share-url='data:post.url'>
+                          <a aria-label='Share on Facebook' class='ns-share-btn ns-share-btn--facebook' data-share-net='facebook' href='#' rel='noopener noreferrer' target='_blank'>
+                            <svg aria-hidden='true' fill='currentColor' height='16' viewBox='0 0 24 24' width='16'>
+                              <path d='M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z'/>
+                            </svg>
+                          </a>
+                          <a aria-label='Share on Pinterest' class='ns-share-btn ns-share-btn--pinterest' data-share-net='pinterest' href='#' rel='noopener noreferrer' target='_blank'>
+                            <svg aria-hidden='true' fill='currentColor' height='16' viewBox='0 0 24 24' width='16'>
+                              <path d='M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.3-.08.33-.26 1.04-.29 1.19-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.47 2.59 6.47 6.06 0 3.61-2.28 6.52-5.44 6.52-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z'/>
+                            </svg>
+                          </a>
+                          <a aria-label='Share on X' class='ns-share-btn ns-share-btn--x' data-share-net='x' href='#' rel='noopener noreferrer' target='_blank'>
+                            <svg aria-hidden='true' fill='currentColor' height='15' viewBox='0 0 24 24' width='15'>
+                              <path d='M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z'/>
+                            </svg>
+                          </a>
+                        </div>
+
+                        <div class='ns-single-content' itemprop='articleBody'>
+                          <data:post.body/>
+                        </div>
+
+                        <div class='ns-post-footer-nav'>
+                          <b:if cond='data:post.labels'>
+                            <div class='ns-post-footer-nav__row'>
+                              <span aria-hidden='true' class='ns-post-footer-nav__icon'>
+                                <svg fill='currentColor' height='18' viewBox='0 0 24 24' width='18'>
+                                  <path d='M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z'/>
+                                </svg>
+                              </span>
+                              <span class='ns-post-footer-nav__links'>
+                                <b:loop index='i' values='data:post.labels' var='label'>
+                                  <b:if cond='data:i &gt; 0'>, </b:if>
+                                  <a expr:href='data:label.url'><data:label.name/></a>
+                                </b:loop>
+                              </span>
+                            </div>
+                          </b:if>
+                          <b:if cond='data:olderPageUrl'>
+                            <div class='ns-post-footer-nav__row'>
+                              <span aria-hidden='true' class='ns-post-footer-nav__icon'>
+                                <svg fill='none' height='16' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.2' viewBox='0 0 24 24' width='16'>
+                                  <polyline points='15 18 9 12 15 6'/>
+                                </svg>
+                              </span>
+                              <a class='ns-post-footer-nav__links' expr:href='data:olderPageUrl'>Previous Post</a>
+                            </div>
+                          </b:if>
+                          <b:if cond='data:newerPageUrl'>
+                            <div class='ns-post-footer-nav__row'>
+                              <span aria-hidden='true' class='ns-post-footer-nav__icon'>
+                                <svg fill='none' height='16' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.2' viewBox='0 0 24 24' width='16'>
+                                  <polyline points='9 18 15 12 9 6'/>
+                                </svg>
+                              </span>
+                              <a class='ns-post-footer-nav__links' expr:href='data:newerPageUrl'>Next Post</a>
+                            </div>
+                          </b:if>
+                        </div>
+
+                        <aside aria-label='About BM Asoshido' class='ns-single-author-box'>
+                          <figure class='ns-single-author-box__photo'>
+                            <img alt='BM Asoshido' src='{{IMG_FOUNDER_PORTRAIT}}'/>
+                          </figure>
+                          <p class='ns-single-author-box__bio'>
+                            <strong>BM Asoshido</strong> is the founder of PennyBloom, an independent personal finance publication exploring money, financial behaviour and the decisions that shape people&#39;s financial lives. Combining personal experiences, research, financial analysis and practical perspectives, PennyBloom encourages more informed conversations about money. <a href='/p/about-us.html'>Learn More!</a>
+                          </p>
+                          <div class='ns-single-author-box__socials'>
+                            <a aria-label='Pinterest' class='ns-single-author-box__social-btn' href='https://pinterest.com' rel='noopener noreferrer' target='_blank'>
+                              <svg aria-hidden='true' fill='currentColor' height='18' viewBox='0 0 24 24' width='18'>
+                                <path d='M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.3-.08.33-.26 1.04-.29 1.19-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.47 2.59 6.47 6.06 0 3.61-2.28 6.52-5.44 6.52-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z'/>
+                              </svg>
+                            </a>
+                            <a aria-label='Email PennyBloom' class='ns-single-author-box__social-btn' href='mailto:contact@pennybloom.com'>
+                              <svg aria-hidden='true' fill='none' height='18' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='18'>
+                                <rect height='16' rx='2' width='20' x='2' y='4'/>
+                                <path d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7'/>
+                              </svg>
+                            </a>
+                          </div>
+                        </aside>
+                      </article>
+
+                      <!-- Burgundy Related Posts Strip -->
+                      <section aria-label='Related Posts' class='ns-related-posts'>
+                        <div class='ns-related-posts__inner'>
+                          <b:if cond='data:post.labels'>
+                            <ul class='ns-related-posts__list' expr:data-ns-current-url='data:post.url' expr:data-ns-label='data:post.labels.first.name' id='ns-related-posts-list'/>
+                          <b:else/>
+                            <ul class='ns-related-posts__list' data-ns-label='' expr:data-ns-current-url='data:post.url' id='ns-related-posts-list'/>
+                          </b:if>
+                        </div>
+                      </section>
+                    </b:loop>
+                  </div>
+
+                <b:else/>
+
+                  <!-- STATIC PAGES (/p/*.html) -->
+                  <b:if cond='data:view.isPage'>
+                    <div class='ns-single-main'>
+                      <b:loop values='data:posts' var='post'>
+                        <article class='ns-single-article ns-page-article'>
+                          <h1 class='ns-single-title ns-page-title'><data:post.title/></h1>
+                          <div class='ns-single-content ns-page-content'>
+                            <data:post.body/>
+                          </div>
+                        </article>
+                      </b:loop>
+                    </div>
+
+                  <b:else/>
+
+                  <!-- LABEL ARCHIVE (/search/label/*) -->
+                  <b:if cond='data:view.isLabelSearch'>
+                    <div class='ns-archive-main'>
+                      <header class='ns-archive-header'>
+                        <div class='ns-archive-header__inner'>
+                          <h1 class='ns-archive-header__title'><data:view.search.label/></h1>
+                        </div>
+                      </header>
+
+                      <section class='ns-archive-section'>
+                        <div class='ns-archive-frame'>
+                          <div class='ns-archive-grid' id='ns-archive-grid'>
+                            <b:if cond='data:posts.empty'>
+                              <p class='ns-feed-empty'>No posts have been published here yet.</p>
+                            <b:else/>
+                              <b:loop values='data:posts' var='post'>
+                                <article class='ns-archive-card'>
+                                  <b:if cond='data:post.featuredImage'>
+                                    <a class='ns-archive-card__image' expr:href='data:post.url'>
+                                      <img expr:alt='data:post.title' expr:src='data:post.featuredImage'/>
+                                    </a>
+                                  </b:if>
+                                  <h2 class='ns-archive-card__title'>
+                                    <a expr:href='data:post.url'><data:post.title/></a>
+                                  </h2>
+                                  <p class='ns-archive-card__date'><data:post.date/></p>
+                                  <p class='ns-archive-card__excerpt'><data:post.snippets.short/></p>
+                                </article>
+                              </b:loop>
+                            </b:if>
+                          </div>
+                        </div>
+
+                        <nav aria-label='Pagination' class='ns-archive-pagination' data-ns-pagination='archive' data-ns-per-page='20'>
+                          <b:if cond='data:newerPageUrl'>
+                            <a class='ns-page-btn' expr:href='data:newerPageUrl'>Previous</a>
+                          </b:if>
+                          <b:if cond='data:olderPageUrl'>
+                            <a class='ns-page-btn' expr:href='data:olderPageUrl'>Next</a>
+                          </b:if>
+                        </nav>
+                      </section>
+                    </div>
+
+                  <b:else/>
+
+                    <!-- KEYWORD SEARCH RESULTS (/search?q=...) -->
+                    <b:if cond='data:view.isSearch and data:view.search.query'>
+                      <div class='ns-search-main'>
+                        <div class='ns-search-header-card'>
+                          <h1 class='ns-search-title'>Search Results for: <data:view.search.query/></h1>
+                        </div>
+
+                        <b:if cond='data:posts.empty'>
+                          <div class='ns-search-empty-card'>
+                            <p class='ns-error-text'>Sorry, no articles matched your search. Try searching for another keyword below.</p>
+                            <form action='/search' class='ns-inline-search-form' method='get' role='search'>
+                              <input aria-label='Search PennyBloom' name='q' placeholder='Search PennyBloom...' type='search'/>
+                              <button type='submit'>Search</button>
+                            </form>
+                          </div>
+                        <b:else/>
+                          <div class='ns-search-list'>
+                            <b:loop values='data:posts' var='post'>
+                              <article class='ns-search-card'>
+                                <h2 class='ns-search-card__title'>
+                                  <a expr:href='data:post.url'><data:post.title/></a>
+                                </h2>
+                                <div class='ns-single-meta'>
+                                  <time><data:post.date/></time>
+                                  <span>by</span>
+                                  <a class='ns-single-meta__author' href='/p/about-us.html'>BM Asoshido</a>
+                                </div>
+                                <b:if cond='data:post.featuredImage'>
+                                  <a class='ns-search-card__featured' expr:href='data:post.url'>
+                                    <img expr:alt='data:post.title' expr:src='data:post.featuredImage'/>
+                                  </a>
+                                </b:if>
+                                <p class='ns-search-card__excerpt'><data:post.snippets.short/></p>
+                                <b:if cond='data:post.labels'>
+                                  <div class='ns-post-footer-nav__row ns-search-card__cats'>
+                                    <span aria-hidden='true' class='ns-post-footer-nav__icon'>
+                                      <svg fill='currentColor' height='18' viewBox='0 0 24 24' width='18'>
+                                        <path d='M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z'/>
+                                      </svg>
+                                    </span>
+                                    <span class='ns-post-footer-nav__links'>
+                                      <b:loop index='i' values='data:post.labels' var='label'>
+                                        <b:if cond='data:i &gt; 0'>, </b:if>
+                                        <a expr:href='data:label.url'><data:label.name/></a>
+                                      </b:loop>
+                                    </span>
+                                  </div>
+                                </b:if>
+                              </article>
+                            </b:loop>
+                          </div>
+
+                          <nav aria-label='Search pagination' class='ns-search-pagination'>
+                            <b:if cond='data:newerPageUrl'>
+                              <a expr:href='data:newerPageUrl'>&#8592; Previous</a>
+                            </b:if>
+                            <b:if cond='data:olderPageUrl'>
+                              <a expr:href='data:olderPageUrl'>Next &#8594;</a>
+                            </b:if>
+                          </nav>
+                        </b:if>
+                      </div>
+
+                    <b:else/>
+
+                      <!-- ARCHIVE / BLOG INDEX (/search?max-results=20 or date archive) -->
+                      <div class='ns-archive-main'>
+                        <header class='ns-archive-header'>
+                          <div class='ns-archive-header__inner'>
+                            <b:if cond='data:view.isArchive'>
+                              <h1 class='ns-archive-header__title'><data:blog.pageName/></h1>
+                            <b:else/>
+                              <h1 class='ns-archive-header__title'>Articles</h1>
+                            </b:if>
+                          </div>
+                        </header>
+
+                        <section class='ns-archive-section'>
+                          <div class='ns-archive-frame'>
+                            <div class='ns-archive-grid' id='ns-archive-grid'>
+                              <b:if cond='data:posts.empty'>
+                                <p class='ns-feed-empty'>No posts have been published here yet.</p>
+                              <b:else/>
+                                <b:loop values='data:posts' var='post'>
+                                  <article class='ns-archive-card'>
+                                    <b:if cond='data:post.featuredImage'>
+                                      <a class='ns-archive-card__image' expr:href='data:post.url'>
+                                        <img expr:alt='data:post.title' expr:src='data:post.featuredImage'/>
+                                      </a>
+                                    </b:if>
+                                    <h2 class='ns-archive-card__title'>
+                                      <a expr:href='data:post.url'><data:post.title/></a>
+                                    </h2>
+                                    <p class='ns-archive-card__date'><data:post.date/></p>
+                                    <p class='ns-archive-card__excerpt'><data:post.snippets.short/></p>
+                                  </article>
+                                </b:loop>
+                              </b:if>
+                            </div>
+                          </div>
+
+                          <nav aria-label='Pagination' class='ns-archive-pagination' data-ns-pagination='archive' data-ns-per-page='20'>
+                            <b:if cond='data:newerPageUrl'>
+                              <a class='ns-page-btn' expr:href='data:newerPageUrl'>Previous</a>
+                            </b:if>
+                            <b:if cond='data:olderPageUrl'>
+                              <a class='ns-page-btn' expr:href='data:olderPageUrl'>Next</a>
+                            </b:if>
+                          </nav>
+                        </section>
+                      </div>
+                    </b:if>
+                  </b:if>
+                </b:if>
+              </b:if>
+            </b:if>
+            </b:if>
+          </b:includable>
+        </b:widget>
+      </b:section>
+
+      <!-- Fallback container used automatically if Blogger layout cache omits Blog1 on non-homepage routes -->
+      <div id='ns-fallback-root'/>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class='ns-footer' role='contentinfo'>
+      <div class='ns-footer__columns'>
+        <div>
+          <p class='ns-logo ns-logo--inverted'>
+            <a class='ns-logo__link' expr:href='data:blog.homepageUrl'>
+              <span class='ns-logo__first'>PENNY</span>
+              <span class='ns-logo__badge'>BLOOM</span>
+            </a>
+          </p>
+          <p class='ns-footer__mission'>PennyBloom is an independent personal finance and financial lifestyle publication founded by BM Asoshido. Through research, personal experiences and practical analysis, we explore money management, spending behaviour, saving, debt, wealth-building and the decisions that shape financial well-being. Our mission is to help readers understand their financial habits, question familiar money advice and make more informed financial decisions.</p>
+        </div>
+
+        <div>
+          <h3 class='ns-footer__heading'>Useful Links</h3>
+          <ul class='ns-footer__links'>
+            <li><a href='/p/about-us.html'>About Us</a></li>
+            <li><a href='/p/contact-us.html'>Contact Us</a></li>
+            <li><a href='/p/privacy-policy.html'>Privacy Policy</a></li>
+            <li><a href='/p/disclaimer.html'>Disclaimer</a></li>
+            <li><a href='/search?max-results=20'>Blog</a></li>
+            <li><a href='/p/dmca.html'>DMCA</a></li>
+            <li><a href='/p/editorial-guidelines-policy.html'>Editorial Guidelines Policy</a></li>
+            <li><a href='/p/terms-of-service.html'>Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class='ns-footer__heading'>Let&#39;s Stay in Touch</h3>
+          <div class='ns-social-pills'>
+            <a class='ns-social-pill' href='https://pinterest.com' rel='noreferrer noopener' target='_blank'>
+              <svg aria-hidden='true' fill='currentColor' viewBox='0 0 24 24'>
+                <path d='M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.3-.08.33-.26 1.04-.29 1.19-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.47 2.59 6.47 6.06 0 3.61-2.28 6.52-5.44 6.52-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z'/>
+              </svg>
+              <span>Pinterest</span>
+            </a>
+            <a class='ns-social-pill' href='mailto:contact@pennybloom.com'>
+              <svg aria-hidden='true' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'>
+                <rect height='16' rx='2' width='20' x='2' y='4'/>
+                <path d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7'/>
+              </svg>
+              <span>Mail</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class='ns-footer__factcheck'>Every article on PennyBloom is researched, reviewed for clarity, and carefully proofread before publication.</p>
+      <hr class='ns-footer__divider'/>
+      <p class='ns-footer__copyright'>&#169; 2026 PennyBloom | All Rights Reserved</p>
+
+      <b:section class='ns-footer-widgets' id='footer' name='Footer Widgets' showaddelement='no'/>
+    </footer>
+
+  </div>
+
+  <script type='text/javascript'>//<![CDATA[
+window.PENNYBLOOM_CONFIG = {{CONFIG_JSON}};
+{{SCRIPTS}}
+  //]]></script>
+</body>
+</html>

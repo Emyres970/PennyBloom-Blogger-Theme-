@@ -1,0 +1,73 @@
+{
+  "_comment": "Centralized image URLs and theme settings for PennyBloom Blogger Theme. Replace the placeholder URLs under 'images' with your Blogger-hosted (blogger.googleusercontent.com) image URLs once uploaded, and update newsletter.actionUrl if you use a Kit form, then run `python3 build.py`.",
+  "brand": {
+    "name": "PennyBloom",
+    "wordmarkFirst": "PENNY",
+    "wordmarkBadge": "BLOOM",
+    "authorName": "BM Asoshido",
+    "email": "contact@pennybloom.com",
+    "pinterestUrl": "https://pinterest.com",
+    "copyrightYear": "2026"
+  },
+  "newsletter": {
+    "provider": "kit",
+    "formId": "REPLACE_WITH_KIT_FORM_ID",
+    "actionUrl": "https://app.kit.com/forms/REPLACE_WITH_KIT_FORM_ID/subscriptions"
+  },
+  "images": {
+    "hero": "/moseb-assets/images/hero-pennybloom.jpg",
+    "categoryMoneyManagement": "/moseb-assets/images/cat-money-management.jpg",
+    "categoryDebtsCredits": "/moseb-assets/images/cat-debts-credits.jpg",
+    "categoryWealthBuilding": "/moseb-assets/images/cat-wealth-building.jpg",
+    "categoryMoneyMaking": "/moseb-assets/images/cat-money-making.jpg",
+    "founderTop": "/moseb-assets/images/hero-pennybloom.jpg",
+    "founderPortrait": "/moseb-assets/images/founder-bm-asoshido.jpg"
+  },
+  "feeds": {
+    "featuredLabel": "Featured",
+    "featuredCount": 4,
+    "latestCount": 6,
+    "categorySections": [
+      {
+        "id": "money-management",
+        "titleLine1": "Money",
+        "titleLine2": "Management",
+        "label": "Money Management",
+        "count": 3
+      },
+      {
+        "id": "debts-and-credits",
+        "titleLine1": "Debts &",
+        "titleLine2": "Credits",
+        "label": "Debts & Credits",
+        "count": 3
+      },
+      {
+        "id": "wealth-building",
+        "titleLine1": "Wealth",
+        "titleLine2": "Building",
+        "label": "Wealth Building",
+        "count": 3
+      },
+      {
+        "id": "money-making",
+        "titleLine1": "Money",
+        "titleLine2": "Making",
+        "label": "Money Making",
+        "count": 3
+      }
+    ],
+    "relatedCount": 5,
+    "postsPerPage": 20
+  },
+  "routes": {
+    "blogIndex": "/search?max-results=20",
+    "aboutPage": "/p/about-us.html",
+    "contactPage": "/p/contact-us.html",
+    "privacyPage": "/p/privacy-policy.html",
+    "disclaimerPage": "/p/disclaimer.html",
+    "dmcaPage": "/p/dmca.html",
+    "editorialPage": "/p/editorial-guidelines-policy.html",
+    "termsPage": "/p/terms-of-service.html"
+  }
+}
