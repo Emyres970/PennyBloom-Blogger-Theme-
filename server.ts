@@ -209,6 +209,7 @@ async function listRepoFiles() {
     'README.md',
     '.github/workflows/build-blogger-theme.yml',
     'assets/images/hero-pennybloom.jpg',
+    'assets/images/founder-workspace.jpg',
     'assets/images/cat-money-management.jpg',
     'assets/images/cat-debts-credits.jpg',
     'assets/images/cat-wealth-building.jpg',
@@ -362,7 +363,7 @@ const PREVIEW_POSTS = [
   {
     title: 'Questioning Familiar Money Advice That No Longer Fits Your Life',
     url: '/api/preview?view=post',
-    thumb: '/moseb-assets/images/hero-pennybloom.jpg',
+    thumb: '/moseb-assets/images/founder-workspace.jpg',
     date: 'November 2, 2026',
     labels: ['Money Management'],
     excerpt:
@@ -487,6 +488,7 @@ function buildPreviewHtml(
   label: string
 ): string {
   const imgHero = '/moseb-assets/images/hero-pennybloom.jpg';
+  const imgFounderTop = '/moseb-assets/images/founder-workspace.jpg';
   const imgMoneyMgmt = '/moseb-assets/images/cat-money-management.jpg';
   const imgDebts = '/moseb-assets/images/cat-debts-credits.jpg';
   const imgWealth = '/moseb-assets/images/cat-wealth-building.jpg';
@@ -694,7 +696,7 @@ function buildPreviewHtml(
           </div>
           <div class='ns-hero__frame-wrap'>
             <figure class='ns-hero__photo'>
-              <img alt='Forest green PennyBloom journal, brass pen, and burgundy espresso cup on a sunlit desk' src='${imgHero}'/>
+              <img alt='Modern glass skyscrapers and financial district architecture behind a palm tree' src='${imgHero}'/>
             </figure>
           </div>
         </div>
@@ -818,7 +820,7 @@ function buildPreviewHtml(
         <div class='ns-author-columns'>
           <div class='ns-polaroid-stack'>
             <div class='ns-polaroid ns-polaroid--top'>
-              <img alt='PennyBloom finance journal and workspace' src='${imgHero}'/>
+              <img alt='PennyBloom finance journal and workspace' src='${imgFounderTop}'/>
             </div>
             <div class='ns-polaroid ns-polaroid--bottom'>
               <img alt='BM Asoshido, founder of PennyBloom' src='${imgFounderPortrait}'/>
