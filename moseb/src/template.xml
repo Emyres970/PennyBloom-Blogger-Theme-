@@ -157,7 +157,7 @@
             </article>
             <article class='ns-cat-card'>
               <figure class='ns-cat-card__image'>
-                <img alt='Money Making collection' src='{{IMG_CAT_MONEY_MAKING}}'/>
+                <img alt='White canvas money bag filled with dollar bills behind gold and silver coins on a wooden table' class='ns-cat-card__img--making' src='{{IMG_CAT_MONEY_MAKING}}'/>
               </figure>
               <a class='ns-overlap-btn' href='/search/label/Money%20Making'>Show Me More</a>
               <h3 class='ns-cat-card__label'>Money Making</h3>

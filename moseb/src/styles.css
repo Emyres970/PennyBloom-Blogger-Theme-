@@ -589,6 +589,10 @@ html.ns-search-open body {
   object-position: center 72%;
 }
 
+.ns-cat-card__image img.ns-cat-card__img--making {
+  object-position: center 65%;
+}
+
 .ns-overlap-btn {
   position: relative;
   z-index: 3;
