@@ -706,7 +706,7 @@ function buildPreviewHtml(
         <h2 class='ns-categories__heading'>Where would you like to start?</h2>
         <div class='ns-categories__grid'>
           <article class='ns-cat-card'>
-            <figure class='ns-cat-card__image'><img alt='Money Management collection' src='${imgMoneyMgmt}'/></figure>
+            <figure class='ns-cat-card__image'><img alt='Laptop spreadsheet, phone calculator, printed financial charts, and dollar bills on a wooden desk' src='${imgMoneyMgmt}'/></figure>
             <a class='ns-overlap-btn' href='/api/preview?view=label&label=Money+Management'>Show Me More</a>
             <h3 class='ns-cat-card__label'>Money Management</h3>
           </article>
