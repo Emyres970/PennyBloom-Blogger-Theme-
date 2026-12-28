@@ -143,7 +143,7 @@
             </article>
             <article class='ns-cat-card'>
               <figure class='ns-cat-card__image'>
-                <img alt='Debts and Credits collection' src='{{IMG_CAT_DEBTS_CREDITS}}'/>
+                <img alt='Illustration of a Debtor banner crossed out in red above rope-bound hands' class='ns-cat-card__img--debts' src='{{IMG_CAT_DEBTS_CREDITS}}'/>
               </figure>
               <a class='ns-overlap-btn' href='/search/label/Debts%20%26%20Credits'>Show Me More</a>
               <h3 class='ns-cat-card__label'>Debts &amp; Credits</h3>

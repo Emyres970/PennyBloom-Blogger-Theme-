@@ -711,7 +711,7 @@ function buildPreviewHtml(
             <h3 class='ns-cat-card__label'>Money Management</h3>
           </article>
           <article class='ns-cat-card'>
-            <figure class='ns-cat-card__image'><img alt='Debts and Credits collection' src='${imgDebts}'/></figure>
+            <figure class='ns-cat-card__image'><img alt='Illustration of a Debtor banner crossed out in red above rope-bound hands' class='ns-cat-card__img--debts' src='${imgDebts}'/></figure>
             <a class='ns-overlap-btn' href='/api/preview?view=label&label=Debts+%26+Credits'>Show Me More</a>
             <h3 class='ns-cat-card__label'>Debts &amp; Credits</h3>
           </article>

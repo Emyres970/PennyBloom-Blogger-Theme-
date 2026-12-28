@@ -585,6 +585,10 @@ html.ns-search-open body {
   transform: scale(1.02);
 }
 
+.ns-cat-card__image img.ns-cat-card__img--debts {
+  object-position: center 72%;
+}
+
 .ns-overlap-btn {
   position: relative;
   z-index: 3;
