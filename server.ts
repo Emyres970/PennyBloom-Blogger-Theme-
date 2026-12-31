@@ -588,7 +588,7 @@ function buildPreviewHtml(
             </div>
           </div>
           <aside class='ns-single-author-box'>
-            <figure class='ns-single-author-box__photo'><img src='${imgFounderPortrait}' alt='BM Asoshido'/></figure>
+            <figure class='ns-single-author-box__photo'><img src='${imgFounderPortrait}' alt='BM Asoshido in a double-breasted red suit'/></figure>
             <p class='ns-single-author-box__bio'><strong>BM Asoshido</strong> is the founder of PennyBloom, an independent personal finance publication exploring money, financial behaviour and the decisions that shape people's financial lives. Combining personal experiences, research, financial analysis and practical perspectives, PennyBloom encourages more informed conversations about money. <a href='/api/preview?view=page'>Learn More!</a></p>
             <div class='ns-single-author-box__socials'>
               <a class='ns-single-author-box__social-btn' href='https://pinterest.com' target='_blank' rel='noopener noreferrer' aria-label='Pinterest'>
@@ -820,10 +820,10 @@ function buildPreviewHtml(
         <div class='ns-author-columns'>
           <div class='ns-polaroid-stack'>
             <div class='ns-polaroid ns-polaroid--top'>
-              <img alt='PennyBloom finance journal and workspace' src='${imgFounderTop}'/>
+              <img alt='BM Asoshido holding a smartphone while seated at a table' src='${imgFounderTop}'/>
             </div>
             <div class='ns-polaroid ns-polaroid--bottom'>
-              <img alt='BM Asoshido, founder of PennyBloom' src='${imgFounderPortrait}'/>
+              <img alt='BM Asoshido, founder of PennyBloom, in a double-breasted red suit' src='${imgFounderPortrait}'/>
               <p class='ns-polaroid-signature'>BM Asoshido</p>
             </div>
           </div>

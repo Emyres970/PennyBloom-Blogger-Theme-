@@ -972,6 +972,14 @@ html.ns-search-open body {
   object-position: center 18%;
 }
 
+.ns-polaroid--top img {
+  object-position: center 28%;
+}
+
+.ns-polaroid--bottom img {
+  object-position: center 12%;
+}
+
 .ns-polaroid-signature {
   font-family: var(--ns-font-script);
   font-size: 2rem;
@@ -1250,7 +1258,7 @@ html.ns-search-open body {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center 12%;
 }
 
 .ns-single-author-box__bio {
