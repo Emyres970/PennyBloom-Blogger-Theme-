@@ -16,6 +16,7 @@
   <link href='https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap' rel='stylesheet'/>
   <b:skin><![CDATA[
 {{STYLES}}
+{{EMBEDDED_IMAGE_CSS}}
   ]]></b:skin>
 </head>
 <body>
@@ -136,7 +137,7 @@
           <div class='ns-categories__grid'>
             <article class='ns-cat-card'>
               <figure class='ns-cat-card__image'>
-                <img alt='Laptop spreadsheet, phone calculator, printed financial charts, and dollar bills on a wooden desk' src='{{IMG_CAT_MONEY_MANAGEMENT}}'/>
+                <img alt='Laptop spreadsheet, phone calculator, printed financial charts, and dollar bills on a wooden desk' class='ns-cat-card__img--money-mgmt' src='{{IMG_CAT_MONEY_MANAGEMENT}}'/>
               </figure>
               <a class='ns-overlap-btn' href='/search/label/Money%20Management'>Show Me More</a>
               <h3 class='ns-cat-card__label'>Money Management</h3>
@@ -150,7 +151,7 @@
             </article>
             <article class='ns-cat-card'>
               <figure class='ns-cat-card__image'>
-                <img alt='Stepped glass-and-steel skyscrapers rising against a pale cloudy sky symbolizing Wealth Building' src='{{IMG_CAT_WEALTH_BUILDING}}'/>
+                <img alt='Stepped glass-and-steel skyscrapers rising against a pale cloudy sky symbolizing Wealth Building' class='ns-cat-card__img--wealth' src='{{IMG_CAT_WEALTH_BUILDING}}'/>
               </figure>
               <a class='ns-overlap-btn' href='/search/label/Wealth%20Building'>Show Me More</a>
               <h3 class='ns-cat-card__label'>Wealth Building</h3>

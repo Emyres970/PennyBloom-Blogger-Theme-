@@ -134,12 +134,12 @@ async function computeFindings(template: string, styles: string, scripts: string
 
   if (configRaw.includes('/moseb-assets/images/') || configRaw.includes('REPLACE_WITH')) {
     findings.push({
-      id: 'swap-image-urls',
-      severity: 'info',
+      id: 'images-embedded',
+      severity: 'ok',
       file: 'theme-config.json',
-      title: 'Swap local image paths for Blogger-hosted URLs before live upload',
+      title: 'Local images auto-embedded inside blogger-theme.xml',
       detail:
-        'PennyBloom editorial images are loaded locally from `moseb/assets/images/` for preview. Upload them to Blogger and paste the resulting `blogger.googleusercontent.com` URLs into `theme-config.json`, then rebuild.',
+        'All local images in `moseb/assets/images/` are automatically embedded as optimized base64 CSS inside `<b:skin><![CDATA[...]]>`, so the theme works immediately on Blogger with no manual uploads. You can still swap in external `https://` URLs anytime.',
     });
   } else if (configRaw.includes('blogger.googleusercontent.com') || configRaw.includes('https://')) {
     findings.push({
@@ -706,7 +706,7 @@ function buildPreviewHtml(
         <h2 class='ns-categories__heading'>Where would you like to start?</h2>
         <div class='ns-categories__grid'>
           <article class='ns-cat-card'>
-            <figure class='ns-cat-card__image'><img alt='Laptop spreadsheet, phone calculator, printed financial charts, and dollar bills on a wooden desk' src='${imgMoneyMgmt}'/></figure>
+            <figure class='ns-cat-card__image'><img alt='Laptop spreadsheet, phone calculator, printed financial charts, and dollar bills on a wooden desk' class='ns-cat-card__img--money-mgmt' src='${imgMoneyMgmt}'/></figure>
             <a class='ns-overlap-btn' href='/api/preview?view=label&label=Money+Management'>Show Me More</a>
             <h3 class='ns-cat-card__label'>Money Management</h3>
           </article>
@@ -716,7 +716,7 @@ function buildPreviewHtml(
             <h3 class='ns-cat-card__label'>Debts &amp; Credits</h3>
           </article>
           <article class='ns-cat-card'>
-            <figure class='ns-cat-card__image'><img alt='Stepped glass-and-steel skyscrapers rising against a pale cloudy sky symbolizing Wealth Building' src='${imgWealth}'/></figure>
+            <figure class='ns-cat-card__image'><img alt='Stepped glass-and-steel skyscrapers rising against a pale cloudy sky symbolizing Wealth Building' class='ns-cat-card__img--wealth' src='${imgWealth}'/></figure>
             <a class='ns-overlap-btn' href='/api/preview?view=label&label=Wealth+Building'>Show Me More</a>
             <h3 class='ns-cat-card__label'>Wealth Building</h3>
           </article>
