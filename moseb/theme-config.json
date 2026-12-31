@@ -1,5 +1,5 @@
 {
-  "_comment": "Centralized image URLs and theme settings for PennyBloom Blogger Theme. Replace the placeholder URLs under 'images' with your Blogger-hosted (blogger.googleusercontent.com) image URLs once uploaded, and update newsletter.actionUrl if you use a Kit form, then run `python3 build.py`.",
+  "_comment": "Centralized image URLs and theme settings for PennyBloom Blogger Theme. Images load directly from the public GitHub repository (raw.githubusercontent.com); update newsletter.actionUrl if you use a Kit form, then run `python3 build.py`.",
   "brand": {
     "name": "PennyBloom",
     "wordmarkFirst": "PENNY",
@@ -15,13 +15,13 @@
     "actionUrl": "https://app.kit.com/forms/REPLACE_WITH_KIT_FORM_ID/subscriptions"
   },
   "images": {
-    "hero": "/moseb-assets/images/hero-pennybloom.jpg",
-    "categoryMoneyManagement": "/moseb-assets/images/cat-money-management.jpg",
-    "categoryDebtsCredits": "/moseb-assets/images/cat-debts-credits.jpg",
-    "categoryWealthBuilding": "/moseb-assets/images/cat-wealth-building.jpg",
-    "categoryMoneyMaking": "/moseb-assets/images/cat-money-making.jpg",
-    "founderTop": "/moseb-assets/images/founder-workspace.jpg",
-    "founderPortrait": "/moseb-assets/images/founder-bm-asoshido.jpg"
+    "hero": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/hero-pennybloom.jpg",
+    "categoryMoneyManagement": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/cat-money-management.jpg",
+    "categoryDebtsCredits": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/cat-debts-credits.jpg",
+    "categoryWealthBuilding": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/cat-wealth-building.jpg",
+    "categoryMoneyMaking": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/cat-money-making.jpg",
+    "founderTop": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/founder-workspace.jpg",
+    "founderPortrait": "https://raw.githubusercontent.com/Emyres970/PennyBloom-Blogger-Theme-/main/moseb/assets/images/founder-bm-asoshido.jpg"
   },
   "feeds": {
     "featuredLabel": "Featured",

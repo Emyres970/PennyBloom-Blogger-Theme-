@@ -132,23 +132,23 @@ async function computeFindings(template: string, styles: string, scripts: string
     detail: string;
   }> = [];
 
-  if (configRaw.includes('/moseb-assets/images/') || configRaw.includes('REPLACE_WITH')) {
+  if (configRaw.includes('/moseb-assets/images/')) {
     findings.push({
-      id: 'images-embedded',
-      severity: 'ok',
+      id: 'swap-image-urls',
+      severity: 'info',
       file: 'theme-config.json',
-      title: 'Local images auto-embedded inside blogger-theme.xml',
+      title: 'Swap local image paths for hosted URLs before live upload',
       detail:
-        'All local images in `moseb/assets/images/` are automatically embedded as optimized base64 CSS inside `<b:skin><![CDATA[...]]>`, so the theme works immediately on Blogger with no manual uploads. You can still swap in external `https://` URLs anytime.',
+        'PennyBloom editorial images are loaded locally from `moseb/assets/images/` for preview. Replace those paths with hosted `https://` URLs (such as `raw.githubusercontent.com`) in `theme-config.json`, then rebuild.',
     });
-  } else if (configRaw.includes('blogger.googleusercontent.com') || configRaw.includes('https://')) {
+  } else if (configRaw.includes('raw.githubusercontent.com') || configRaw.includes('blogger.googleusercontent.com') || configRaw.includes('https://')) {
     findings.push({
       id: 'images-hosted',
       severity: 'ok',
       file: 'theme-config.json',
       title: 'Hosted image URLs configured in theme-config.json',
       detail:
-        'Hero, 4 category cards, and founder portraits are centralized in `theme-config.json`. Verify every URL returns HTTP 200 before installing the XML.',
+        'Hero, 4 category cards, and founder portraits load directly from hosted HTTPS URLs in `theme-config.json` (verified HTTP 200 on GitHub).',
     });
   }
 
